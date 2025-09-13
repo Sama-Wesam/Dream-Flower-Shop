@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>موقع أزهار الأحلام </title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <link rel="icon" href="images/111-removebg-preview.png" type="icon"> 
+  <style>
+    body { padding-top: 56px;}
+    .carousel-item img {
+      object-fit: cover;
+      height: 400px;
+      width: 100%;
+    }
+    .section-padding { padding: 60px 0; }
+    .footer {
+      position: fixed;
+      left: 0;
+      bottom: 0;
+      width: 100%;
+      background-color: #343a40;
+      text-align: center;
+      padding: 10px 0;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#"><img src="images/111-removebg-preview.png" width="50px"></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="#">الرئيسية</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#carouselSection">العارض</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#cardsSection">البطاقات</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#formSection">النموذج</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#" data-bs-toggle="modal" data-bs-target="#exampleModal">اتصل بنا</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Carousel -->
+  <div id="carouselSection" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#carouselSection" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+      <button type="button" data-bs-target="#carouselSection" data-bs-slide-to="1" aria-label="Slide 2"></button>
+      <button type="button" data-bs-target="#carouselSection" data-bs-slide-to="2" aria-label="Slide 3"></button>
+    </div>
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img src="images/img1.jpg" class="d-block w-100" alt="الشريحة الأولى">
+        <div class="carousel-caption d-none d-md-block">
+          <h5>أهلا بك في متجر أزهار الأحلام</h5>
+          <p>عالم من الجمال ينتظرك! اكتشف تشكيلتنا الساحرة من الزهور.</p>
+        </div>
+      </div>
+      <div class="carousel-item">
+        <img src="images/52d34512-ffbc-4bba-a1ec-674ce3a71a3e.jpg" class="d-block w-100" alt="الشريحة الثانية">
+        <div class="carousel-caption d-none d-md-block">
+          <h5>لأفراحكم ومناسباتكم السعيدة .. زهور تضيف البهجة والجمال.</h5>
+          <p>ألوان تنبض بالحياة وروائح تأسِرُ الحواس .. زهور لكل مناسبة تجدها هنا.</p>
+        </div>
+      </div>
+      <div class="carousel-item">
+        <img src="images/55.jpg" class="d-block w-100" alt="الشريحة الثالثة">
+        <div class="carousel-caption d-none d-md-block">
+          <h5>أجمل الزهور تصلك أينما كنت .. تسوق الآن بكل سهولة وأمان.</h5>
+          <p>حديقة من الأناقة بين يديك.. اختر هديتك المثالية من أزهارنا الفريدة.</p>
+        </div>
+      </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselSection" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">السابق</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselSection" data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">التالي</span>
+    </button>
+  </div>
+
+  <!-- Cards Section -->
+  <section id="cardsSection" class="section-padding bg-light">
+    <div class="container">
+      <h2 class="text-center mb-4">أجمل ما لدينا  </h2>
+      <div class="row">
+        <div class="col-md-4 mb-4">
+          <div class="card h-100">
+            <img src="images/tolib2.jpg" class="card-img-top" alt="صورة البطاقة 1" height="530px">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">زهرة التوليب</h5>
+              <p class="card-text">ترمز هذه الزهور إلى الجمال والسعادة والحب الرقيق</p>
+              <a href="#" class="btn btn-primary mt-auto"> اطلب الآن</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 mb-4">
+          <div class="card h-100">
+            <img src="images/Fotos De Arissam Braquel Em Flores _ Belas Rosas….jpg" class="card-img-top" alt="صورة البطاقة 2" height="530px">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">ورد الجوري</h5>
+              <p class="card-text">تتميز بجودتها العالية وتمتاز بالتألق والجمال الذي يجعلها خيارًا مثاليًا للاستخدام في الديكورات والتزيينات</p>
+              <a href="#" class="btn btn-primary mt-auto">اطلب الآن </a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 mb-4">
+          <div class="card h-100">
+            <img src="images/aqhwan3.jpg" class="card-img-top" alt="صورة البطاقة 3" height="530px">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">زهرة الأقحوان</h5>
+              <p class="card-text">ترمز للفرح والتفاؤل، والإخلاص والحياة الطويلة، والأقحوان الأبيض يرمز للحقيقة والحب</p>
+              <a href="#" class="btn btn-primary mt-auto">اطلب الآن </a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 mb-4">
+          <div class="card h-100">
+            <img src="images/img4.jpg" class="card-img-top" alt="صورة البطاقة 4" height="530px">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">ورد الجوري الملون</h5>
+              <p class="card-text"> تعبر عن الإثارة والجمال الخفي يمكن استخدامها في مناسبات الرومانسية والإعلان عن الحب والجاذبية. تستخدم أيضًا في صناعة العطور ومستحضرات التجميل بفضل رائحتها العطرية الفواحة تعكس الوردة الجورية البنفسجية الرقة والأنوثة.</p>
+              <a href="#" class="btn btn-primary mt-auto"> اطلب الآن</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 mb-4">
+          <div class="card h-100">
+            <img src="images/Forever Rose.jpg" class="card-img-top" alt="صورة البطاقة 5" height="530px">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">وردة الجوري الحمراء </h5>
+              <p class="card-text"> تتميز رائحة ورد جوري الأحمر بخصائصه المهدئة والمنعشة، والتي تجعله مثالي للاستخدام في العلاجات العشبية والتدليك لتحسين الاسترخاء والتهدئة ،تحمل الكثير من الفوائد الصحية والجمالية والثقافية التي تجعلها قيمة لا تُقدر بثمن في عالمنا المعاصر.</p>
+              <a href="#" class="btn btn-primary mt-auto"> اطلب الآن</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 mb-4">
+          <div class="card h-100">
+            <img src="images/3d31a6ed-cdd9-4a9f-9b10-3b96008bb07f.jpg" class="card-img-top" alt="صورة البطاقة 6" height="530px">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">زهرة التوليب الأرجوانية</h5>
+              <p class="card-text">يرمز التوليب الأرجواني إلى الملوكية والإعجاب والاحترام العميق.يُضفي التوليب الأرجواني شعورًا بالغموض والسحر، مُضيفًا لمسةً من الغموض إلى تنسيقات الزهور.</p>
+              <a href="#" class="btn btn-primary mt-auto"> اطلب الآن</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 mb-4">
+          <div class="card h-100">
+            <img src="images/64744a12-8fd5-499e-8fe7-751b1c4c5505.jpg" class="card-img-top" alt="صورة البطاقة 7" height="530px">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">الجوري الفاتنة</h5>
+              <p class="card-text"> يعبر عن الحب بشغف والتسرع والاندفاع.ويرمز اللون البرتقالي إلى إيقاظ الأحاسيس في النفس، لذا يتم استخدام الورود البرتقالية عند الرغبة في إثارة مشاعر وأحاسيس الشخص الآخر</p>
+              <a href="#" class="btn btn-primary mt-auto"> اطلب الآن</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 mb-4">
+          <div class="card h-100">
+            <img src="images/𝐍𝐨𝐭 𝐌𝐢𝐧𝐞.jpg" class="card-img-top" alt="صورة البطاقة 8" height="530px">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">الجوري الأزرق</h5>
+              <p class="card-text">تتميز هذه الوردة بمزيج مذهل من الألوان الزرقاء،مما يجعلها قطعه فريدة تلفت الأنظار،تعتبر هذه الورود هدية مثالية للمناسبات الخاصة مثل عيد الحب عيد الميلاد او كديكور راقى للمنازل والمكاتب . تقدم في علبه أنيقه تبرز جمالها وتجعلها جاهز للإهداء ،تضفى لمسه من الراقى والفخامه على اى مكان توضع فيه.</p>
+              <a href="#" class="btn btn-primary mt-auto"> اطلب الآن</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 mb-4">
+          <div class="card h-100">
+            <img src="images/yellow.jpg" class="card-img-top" alt="صورة البطاقة 9" height="530px">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">الجوري الأصفر</h5>
+              <p class="card-text">باقة الجوري الأصفر" تجمع بين 20 وردة صفراء زاهية، تعبر عن التفاؤل والفرح. هذه الباقة تنشر أجواء مشرقة وتضفي لمسة من السعادة على أي مناسبة</p>
+              <a href="#" class="btn btn-primary mt-auto"> اطلب الآن</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Form Section -->
+  <section id="formSection" class="section-padding">
+    <div class="container">
+      <h2 class="text-center mb-4">نموذج الاتصال</h2>
+      <form>
+        <div class="mb-3">
+          <label for="exampleInputName1" class="form-label">الاسم</label>
+          <input type="text" class="form-control" id="exampleInputName1" aria-describedby="nameHelp">
+        </div>
+        <div class="mb-3">
+          <label for="exampleInputEmail1" class="form-label">البريد الإلكتروني</label>
+          <input type="email" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp">
+          <div id="emailHelp" class="form-text">لن نشارك بريدك الإلكتروني مع أي شخص آخر.</div>
+        </div>
+        <div class="mb-3">
+          <label for="exampleFormControlTextarea1" class="form-label">الرسالة</label>
+          <textarea class="form-control" id="exampleFormControlTextarea1" rows="3"></textarea>
+        </div>
+        <button type="submit" class="btn btn-success">إرسال</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Modal -->
+  <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="exampleModalLabel">نموذج الاتصال (Modal)</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <form>
+            <div class="mb-3">
+              <label for="modalInputName" class="form-label">الاسم</label>
+              <input type="text" class="form-control" id="modalInputName">
+            </div>
+            <div class="mb-3">
+              <label for="modalInputEmail" class="form-label">البريد الإلكتروني</label>
+              <input type="email" class="form-control" id="modalInputEmail">
+            </div>
+            <div class="mb-3">
+              <label for="modalTextarea" class="form-label">الرسالة</label>
+              <textarea class="form-control" id="modalTextarea" rows="3"></textarea>
+            </div>
+          </form>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">إغلاق</button>
+          <button type="button" class="btn btn-primary">إرسال الرسالة</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer mt-auto py-2 bg-dark">
+    <div class="container text-center">
+      <span class="text-white">جميع الحقوق محفوظة لمصممة الموقع: سما وسام القريناوي 2025</span>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
